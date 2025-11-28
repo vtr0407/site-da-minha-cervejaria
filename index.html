@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cervejaria VTR</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/logo.png">
+    <!-- Fonte e ícones -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+ </head>
+ <body>
+
+    <!-- ==============================
+         CABEÇALHO / MENU
+    ============================== -->
+    <header>
+        <div class="container">
+            <img src="img/logo.png" alt="Logo Cervejaria VTR" class="logo">
+            <nav>
+                <a href="#intro">Início</a>
+                <a href="#menu">Cardápio</a>
+                <a href="#promotions">Promoções</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==============================
+         SEÇÃO DE INTRODUÇÃO
+    ============================== -->
+    <section id="intro"> 
+        <h1>Bem-vindo à Cervejaria VTR</h1>
+ <p>Desfrute das nossas cervejas  ingredientes selecionados e um toque especial que desperta todos os sentidos.   </  
+
+    </section>
+<!-- ======================
+       CARRINHO
+====================== -->
+<div id="cart">
+    <h3>🛒 Carrinho</h3>
+    <ul id="cart-items"></ul>
+    <p><strong>Total: R$ <span id="cart-total">0.00</span></strong></p>
+    <button class="add-cart" data-name="Heineken" data-price="12.00">
+    Adicionar ao Carrinho  
+ </button>  
+ <button class="add-cart" data-name="Brahma puro malte" data-price="8.50">
+     Adicionar ao Carrinho
+ </button> 
+ <button class="add-cart" data-name="Skol" data-price="3.50">
+    Adicionar ao Carrinho
+ </button><button class="add-cart" data-name="Corona" data-price="13.00">
+    Adicionar ao Carrinho
+ </button> 
+ <div> 
+    <!-- ==============================
+         SEÇÃO DE CARDÁPIO
+    ============================== -->
+    <section id="menu" class="menu">
+        <div class="beer-item">
+            <img src="data:image/jpeg;base64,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" alt="Cerveja Brahma duplo malte">
+            <h3>Brahma duplo malte</h3>
+            <p>Amargor intenso com notas cítricas, perfeita para quem aprecia sabores marcantes.</p>
+            <p><strong>Teor alcoólico:</strong> 4.7%</p> <r1>R$ 8,50</r1>
+        </div>
+
+        <div class="beer-item">
+            <img src="https://ibassets.com.br/ib.item.image.large/l-4d92d8f5ee524bc6996b67c58ce14662.jpeg" alt="Cerveja Skol">
+            <h3>Skol</h3>
+
+            <p>Refrescante e leve, dourada e suave, ideal para qualquer momento.</p>
+            <p><strong>Teor alcoólico:</strong> 4.5%</p><r1>R$ 3,50</r1>
+        </div>
+
+        <div class="beer-item">
+            <img src="data:image/jpeg;base64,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" alt="Cerveja heineken">
+            <h3>Heineken</h3>
+            <p>Sabor doçura maltada Amargor moderado e envolvente Final limpo e refrescante.</p>
+            <p><strong>Teor alcoólico:</strong> 5.5%</p><r1>R$ 12,00</r1>
+        </div>
+
+        <div class="beer-item">
+            <img src="https://nossadistribuidorabebidas.com.br/wp-content/uploads/2021/11/Cerveja-Corona-330ml.png" alt="Cerveja corona">
+            <h3>Corona </h3>
+            <p> Leveza maltada Amargor quase imperceptível e Final limpo e refrescante.</p>
+            <p><strong>Teor alcoólico:</strong> 4.8%</p><r1>13,00</r1>
+        </div>
+    </section>
+
+    <!-- ==============================
+         SEÇÃO DE PROMOÇÕES
+    ============================== -->
+    <section id="promotions" class="promotions">
+        <h2>Promoção da Semana 🍻</h2>
+        <p>Leve 3 e pague 2 em todas as nossas cervejas de 600ml até Sexta!</p>
+        <button>Ver Ofertas</button>
+    </section>
+
+<section id="promotions" class="promotions">
+        <h2>Promoção da Semana 🍻</h2>
+        <p>Leve 3 e pague 2 em todas as nossas cervejas de 330ml de Sabado e domingo!</p>
+        <button>Ver Ofertas</button>
+    </section>
+
+    <!-- ==============================
+         SEÇÃO DE CONTATO
+    ============================== -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2>Fale Conosco</h2>
+            <p>Envie sua mensagem, sugestão ou dúvida e responderemos em breve!</p>
+            <form action="#" method="post">
+                <input type="text" name="nome" placeholder="Seu Nome" required>
+                <input type="email" name="email" placeholder="Seu E-mail" required>
+                <textarea name="mensagem" rows="5" placeholder="Sua Mensagem" required></textarea>
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==============================
+         RODAPÉ
+    ============================== -->
+    <footer>
+        <p>&copy; 2025 Cervejaria VTR — Todos os direitos reservados.</p>
+        <p>Rua Pedro Giroto, 1075,  — Bairro  Nova Aliança, - Riberão Preto, SP | Tel: (16) 98214-9232</p>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/cervejariavtr/" target="_blank">
+  Siga-nos no Instagram</a>
+           <a href="https://wa.me/5516988131031" target="_blank">
+  Fale conosco pelo WhatsApp
+ </a>
+ <a href="mailto:contatocervejariavtr@gmail.com" style="background-color:#0072C6;color:white;padding:3px 3px;border-radius:5px;text-decoration:none;font-weight:bold;">
+  Contato por E-mail
+ </a>
+       </div>
+    </footer>
+
+ </body>
+ </html>    
+ <script>
+let cart = [];
+
+// atualiza carrinho na tela
+function updateCart() {
+    const items = document.getElementById("cart-items");
+    const total = document.getElementById("cart-total");
+
+    items.innerHTML = "";
+    let sum = 0;
+
+    cart.forEach(item => {
+        let li = document.createElement("li");
+        li.textContent = `${item.name} - R$ ${item.price.toFixed(2)}`;
+        items.appendChild(li);
+        sum += item.price;
+    });
+
+    total.textContent = sum.toFixed(2);
+}
+
+// adiciona item ao carrinho
+document.querySelectorAll(".add-cart").forEach(btn => {
+    btn.addEventListener("click", () => {
+        const name = btn.getAttribute("data-name");
+        const price = parseFloat(btn.getAttribute("data-price"));
+
+        cart.push({ name, price });
+        updateCart();
+    });
+});
+</script>
+
+</body>
+</html>
+

@@ -1,0 +1,204 @@
+/* ====================================
+   SEÇÃO DE NAVEGAÇÃO (HEADER)
+   ==================================== */
+header {
+    background-color: #010101; /* Cor de fundo escura, remetendo a sofisticação */
+    padding: 15px 0;
+}
+
+header .logo {
+    max-width: 150px;
+    margin-left: 20px;
+}
+
+header nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+header nav a {
+    color: #F1C40F; /* Dourado, cor quente que lembra a cerveja */
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: #e67e22; /* Cor de hover laranja, vibrante */
+}
+
+/* ====================================
+   SEÇÃO DE INTRODUÇÃO
+   ==================================== */
+#intro {
+    background: url('img/cerveja-banner.jpg') no-repeat center center/cover;
+    padding: 60px 0;
+    color: #000000;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+#intro h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+#intro p {
+    font-size: 1.2em;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* ====================================
+   SEÇÃO DE CARDÁPIO (CERVEJAS)
+   ==================================== */
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    background-color: #0b0b0b;
+}
+
+.menu .beer-item {
+    background-color: #fdf8f8;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu .beer-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.menu .beer-item h3 {
+    color: #121111;
+    font-size: 1.5em;
+    margin-top: 10px;
+}
+
+.menu .beer-item p {
+    font-size: 1em;
+    color: #080808;
+    margin: 10px 0;
+}
+
+.menu .beer-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(249, 248, 248, 0.2);
+}
+
+/* ====================================
+   SEÇÃO DE PROMOÇÕES (BANNER)
+   ==================================== */
+.promotions {
+    background-color: #9f227e;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.promotions h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.promotions p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.promotions button {
+    background-color: #030303;
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.promotions button:hover {
+    background-color: #faf9f9;
+}
+
+/* ====================================
+   SEÇÃO DE RODAPÉ
+   ==================================== */
+footer {
+    background-color: #060606;
+    color: #f3f1f1;
+    padding: 40px 0;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+footer a {
+    color: #F1C40F;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #fe9a03;
+}
+
+footer .social-icons {
+    margin-top: 20px;
+}
+
+footer .social-icons a {
+    margin: 0 10px;
+    font-size: 1.5em;
+    color: #F1C40F;
+}
+
+footer .social-icons a:hover {
+    color: #e67e22;
+}
+
+/* ====================================
+   RESPONSIVIDADE
+   ==================================== */
+@media screen and (max-width: 768px) {
+    header nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+    .promotions h2 {
+        font-size: 2em;
+    }
+
+    .promotions p {
+        font-size: 1.1em;
+    }
+
+    footer {
+        font-size: 1em;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #intro h1 {
+        font-size: 2.5em;
+    }
+
+    #intro p {
+        font-size: 1.1em;
+    }
+
+    .menu .beer-item h3 {
+        font-size: 1.3em;
+    }
+}
